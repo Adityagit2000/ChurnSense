@@ -1,0 +1,20 @@
+{
+  "final_model": "Gradient Boosting (tuned)",
+  "threshold": 0.2997,
+  "base_rate": 0.2653698707936959,
+  "n_customers": 7043,
+  "n_test": 1409,
+  "best_params": {
+    "Logistic Regression (tuned)": {
+      "C": 0.1
+    },
+    "Gradient Boosting (tuned)": {
+      "learning_rate": 0.022075612788627845,
+      "max_depth": 3,
+      "min_samples_leaf": 24,
+      "n_estimators": 171,
+      "subsample": 0.7760609974958406
+    }
+  },
+  "trained_at": "2026-12-11 14:50"
+}
